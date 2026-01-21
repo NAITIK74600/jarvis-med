@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "type": "meeting",
+    "title": "Test Meeting",
+    "date_time": "2024-12-25 10:00",
+    "duration_minutes": 60,
+    "participants": [],
+    "location": "TBD",
+    "created": "2025-12-24T17:20:45.598646",
+    "status": "scheduled"
+  }
+]

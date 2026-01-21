@@ -1,0 +1,25 @@
+# Large data files
+6932c39b908b6_detailed_problem_statements_and_datasets/Data for problem Statement 1/NEST 2.0 Data files_Anonymized.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment variables and credentials
+.env
+credential.json
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
